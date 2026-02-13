@@ -15,7 +15,7 @@
 ### *Advanced Machine Learning for Cardiac Risk Assessment*
 
 <p>
-  <a href="https://heartcareai.streamlit.app/">
+  <a href="https://heart-care-ai-apaxskn8vigy5xgqtc6ojh.streamlit.app/">
     <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Streamlit App">
   </a>
   <img src="https://img.shields.io/badge/python-3.8+-blue.svg" alt="Python 3.8+">
@@ -36,7 +36,7 @@
 <br>
 
 <!-- Demo GIF or Main Screenshot -->
-<a href="https://heartcareai.streamlit.app/">
+<a href="https://heart-care-ai-apaxskn8vigy5xgqtc6ojh.streamlit.app/">
   <img src="./assets/home_pred.png" alt="HeartCare AI Banner" width="800" style="border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.25);">
 </a>
 
@@ -195,7 +195,7 @@
 
 ### **Deployment**
 
-[![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://heartcareai.streamlit.app/)
+[![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://heart-care-ai-apaxskn8vigy5xgqtc6ojh.streamlit.app/)
 
 </div>
 
